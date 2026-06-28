@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #ffd6e7, #ffeaf4);
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #8a2c5a;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+
+    padding: 50px;
+    border-radius: 25px;
+
+    text-align: center;
+
+    width: 90%;
+    max-width: 650px;
+
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ff4f9a;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.3rem;
+    margin: 18px 0;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 30px;
+
+    padding: 15px 35px;
+
+    font-size: 1.1rem;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #ff6fae, #ff9ac7);
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.35);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+#message {
+    margin-top: 25px;
+}
+
+#yesButton,
+#noButton{
+    margin: 10px;
+}
+
+#noButton{
+    transition: left 0.12s ease, top 0.12s ease;
+}
